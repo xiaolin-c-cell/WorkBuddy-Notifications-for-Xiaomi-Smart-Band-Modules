@@ -4,35 +4,63 @@
     "restype": "canopus",
     "name": "WorkBuddy 腕上桥",
     "description": "把 WorkBuddy 的用量与 AskUser 提问带进小米手环 10。模块每 1 秒轮询快应用写下的邮箱文件（首行标题、其余正文），发现内容变化就用 ctx->notify 发系统通知；只读文件 + 发通知，不联网、不改系统设置。需要先装 Canopus 框架与 Canopus 模块管理器，装好后在管理器里启用。<br/>适用范围：Xiaomi Smart Band 10（固件 3.1.28 / 3.1.33）。",
-    "preview": ["media/preview.png"],
+    "preview": [
+      "media/preview_home.png",
+      "media/preview_keyboard.png"
+    ],
     "icon": "media/icon.png",
     "cover": "media/cover.png",
     "author": [
-      { "name": "xiaolin-c-cell" }
+      {
+        "name": "xiaolin-c-cell"
+      }
     ]
   },
   "links": [
-    { "title": "源码与编译流程", "url": "https://github.com/xiaolin-c-cell/workbuddy-wrist", "icon": "gitlab-logo" },
-    { "title": "Canopus 框架", "url": "https://github.com/AstralSightStudios/Canopus", "icon": "globe" }
+    {
+      "title": "源码与编译流程",
+      "url": "https://github.com/xiaolin-c-cell/workbuddy-wrist",
+      "icon": "gitlab-logo"
+    },
+    {
+      "title": "Canopus 框架",
+      "url": "https://github.com/AstralSightStudios/Canopus",
+      "icon": "globe"
+    }
   ],
   "downloads": {
     "xmb10": {
       "version": "0.1.0",
       "versionCode": 1,
       "file_name": "downloads/wb_bridge-0.1.0.canopus",
-      "canopus": { "abi": 2, "targets": ["xiaomi-band-10-3.1.28", "xiaomi-band-10-3.1.33"] }
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.28",
+          "xiaomi-band-10-3.1.33"
+        ]
+      }
     },
     "xmb10nfc": {
       "version": "0.1.0",
       "versionCode": 1,
       "file_name": "downloads/wb_bridge-0.1.0.canopus",
-      "canopus": { "abi": 2, "targets": ["xiaomi-band-10-3.1.28", "xiaomi-band-10-3.1.33"] }
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.28",
+          "xiaomi-band-10-3.1.33"
+        ]
+      }
     }
   },
   "ext": {
     "bundledResources": {
       "required": [
-        { "type": "resource", "id": "canopus_manager" }
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        }
       ]
     }
   }

@@ -8,7 +8,8 @@ Canopus 模块 `wb_bridge` 的 AstroBox 资源仓库。
 | `downloads/wb_bridge-0.1.0.canopus` | 模块包（`xiaomi-band-10-3.1.28` / `xiaomi-band-10-3.1.33` 两个 target 的 ELF + 收据 + manifest） |
 | `media/icon.png` | 图标 192×192 |
 | `media/cover.png` | 封面 1200×800（3:2） |
-| `media/preview.png` | 界面预览 720×1280 |
+| `media/preview_home.png` | 界面预览：用量卡 + AskUser 选项 |
+| `media/preview_keyboard.png` | 界面预览：自绘键盘 + 二次确认发送 |
 
 - 版本：0.1.0（version_code 1）
 - 设备：`xmb10`、`xmb10nfc`（Xiaomi Smart Band 10 / 10 NFC，固件 3.1.28、3.1.33）
